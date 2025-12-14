@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BUTTONS</title>
+     <!--In the style tag that's where the css codes go -->
+     <!--The button1 is called the CSS Selector which targets the button1 attribute in the body -->
+     <!--The background-color is the CSS Property and the red you see there is the CSS Value -->
+     <!--In css we use px(pixels) for measurement if that makes sense -->
+     <!--The use of class is to target the buttons individually and then give it properties-->
+    <style> 
+
+    .subscribe-button{
+        height: 36px;
+        width: 105px;
+        background-color: rgb(200, 0, 0); 
+        color: white;
+        font-family: Arial;
+        border-radius: 3px;
+        cursor: pointer;
+        border: none;
+        margin-right: 20px;
+        transition: opacity 0.15s;
+
+       }
+    .subscribe-button:hover{
+        opacity: 0.8;
+    }
+    .subscribe-button:active{
+        opacity: 0.5;
+    }
+
+
+       .join-button{
+        background-color: white;
+        width: 62px;
+        height: 36px;
+        border-color: rgb(0, 166, 255);
+        color: rgb(0, 166, 255);
+        font-family: Arial;
+        border-style: solid;
+        cursor: pointer;
+        border-radius: 2px;
+        margin-right: 20px;
+        transition: background-color 1s, color 0.8s;
+       }
+       .join-button:hover{
+        background-color: rgb(0, 166, 255);
+        color: white;
+       }
+       .join-button:active{
+        opacity: 0.5;
+       }
+
+       .tweet-button{
+        color: white;
+        font-family: Arial;
+        background-color: rgb(0, 119, 255);
+        border-radius: 25px;
+        font-size: 18px;
+        width: 90px;
+        height:36px ;
+        border-style: solid;
+        cursor: pointer;
+        font-weight: bold;
+        border-color: rgb(0, 119, 255);
+        transition: background-color  0.5s,color 0.4s;
+        transition: box-shadow 0.15s;
+       
+       }
+
+       .tweet-button:hover{
+        background-color: white;
+        color: rgb(0, 119, 255);
+        border-color: rgb(0, 119, 255);
+        box-shadow: 5px 5px 10px rgba(0,0,0,0.15);
+       }
+       .tweet-button:active{
+        opacity: 0.5;
+       }
+    
+
+    </style>
+</head>
+<body>
+    <!--In this lesson I will be creating three buttons : SUBSCRIBE,JOIN and TWEET Button-->
+    <button class="subscribe-button">
+        SUBSCRIBE
+    </button1>
+
+    <button class="join-button">
+        JOIN
+    </button>
+
+    <button class="tweet-button">
+        Tweet
+    </button>
+
+    <!--THE GENERAL TECHNIQUE FOR CREATING BUTTON(AS A BEGINNER IS....)-->
+    <!--1. Create the element(button) with HTML 
+    2.Style with CSS one-by-one
+    -->
+
+    <!--BREAKING DOWN MOST OF THE PROPERTIES USED IN THE CSS-->
+    <!--
+    1."background-color:"---This is for changing the background of the element 
+    2."color:"---This is for changing the text color
+    3."font-size:"---This is for changing the size of the font 
+    4."font-family:"---This is selecting a font of choice 
+    5."width:"---This changes the width of the button
+    6."height:"---This changes the height of the button
+    7."border-radius:"---This is for changing the roundness of a button
+    8."font-weight:"---This gives more boldness to a font 
+    9."border-style:"---This makes the border more solid or any property you choose for it 
+    -->
+
+    <!--Lesson 3 :Hovers, Transitions & Shadows
+    eg: 
+    .subscribe-button:hover{
+    } 
+    .subscribe-button:active{
+    }
+    box-shadow:0 0 0  color ; (horizontal)(vertical )(blur) (rgba);
+    rgba- The a is the opacity
+    eg : box-shadow :5px 5px 10px rgba(0, 0, 0, 0.15); 
+
+    Active executes when you click on the element 
+    Hover executes when you hover over the element 
+
+    Opacity takes a value of 0 and 1 - It's used to fade out and element 
+    The transitions is also the time taken for a next property to take effect 
+    -->
+
+    
+</body>
+</html>
